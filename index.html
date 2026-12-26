@@ -1,0 +1,1021 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional portfolio of Santhosh Vishwamitra - Web Developer, Digital Publisher, Content Writer and Founder of Vishwamitra Chronicles.">
+    <meta name="author" content="Santhosh Vishwamitra">
+    <meta name="theme-color" content="#101827">
+    <title>Santhosh Vishwamitra | Professional Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --bg: #0b1120;
+            --surface: #111b2e;
+            --surface-light: #17243a;
+            --text: #e8edf5;
+            --muted: #9baac0;
+            --accent: #67b7e8;
+            --border: rgba(255,255,255,.09);
+            --max-width: 1120px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 85px;
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--text);
+            font-family: 'DM Sans', sans-serif;
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .container {
+            width: min(92%, var(--max-width));
+            margin: auto;
+        }
+
+        /* Navigation */
+
+        .navbar {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(11,17,32,.94);
+            backdrop-filter: blur(16px);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .nav-inner {
+            min-height: 72px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .brand {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 17px;
+            font-weight: 700;
+            letter-spacing: -.5px;
+        }
+
+        .brand span {
+            color: var(--accent);
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            list-style: none;
+            font-size: 13px;
+            color: var(--muted);
+        }
+
+        .nav-links a:hover {
+            color: var(--accent);
+        }
+
+        /* Hero */
+
+        .hero {
+            padding: 105px 0 90px;
+            border-bottom: 1px solid var(--border);
+            background:
+                radial-gradient(ellipse at 85% 15%, rgba(57,139,195,.15), transparent 40%),
+                radial-gradient(ellipse at 5% 90%, rgba(40,85,145,.12), transparent 35%);
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--accent);
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 22px;
+        }
+
+        .eyebrow::before {
+            content: "";
+            width: 25px;
+            height: 1px;
+            background: var(--accent);
+        }
+
+        h1, h2, h3 {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+
+        .hero h1 {
+            font-size: clamp(42px, 7vw, 76px);
+            line-height: 1.08;
+            letter-spacing: -3px;
+            max-width: 850px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: var(--accent);
+        }
+
+        .hero-subtitle {
+            color: #c1ccda;
+            font-size: clamp(15px, 2vw, 19px);
+            font-weight: 500;
+            margin-bottom: 20px;
+        }
+
+        .hero-description {
+            max-width: 720px;
+            color: var(--muted);
+            font-size: 15px;
+            margin-bottom: 32px;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 21px;
+            border-radius: 5px;
+            font-size: 13px;
+            font-weight: 700;
+            transition: .2s ease;
+        }
+
+        .btn-primary {
+            background: var(--accent);
+            color: #081522;
+        }
+
+        .btn-primary:hover {
+            background: #91d0f3;
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            border: 1px solid var(--border);
+            color: var(--text);
+        }
+
+        .btn-outline:hover {
+            border-color: var(--accent);
+            color: var(--accent);
+        }
+
+        /* Sections */
+
+        section {
+            padding: 78px 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .section-label {
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 11px;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .section-title {
+            font-size: clamp(27px, 4vw, 38px);
+            letter-spacing: -1px;
+            margin-bottom: 28px;
+        }
+
+        .section-description {
+            max-width: 760px;
+            color: var(--muted);
+            font-size: 15px;
+        }
+
+        /* Profile */
+
+        .profile-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr;
+            gap: 55px;
+        }
+
+        .profile-text {
+            color: var(--muted);
+            font-size: 15px;
+        }
+
+        .profile-text p {
+            margin-bottom: 16px;
+        }
+
+        .identity-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            padding: 27px;
+            border-radius: 9px;
+        }
+
+        .identity-card h3 {
+            font-size: 17px;
+            margin-bottom: 18px;
+        }
+
+        .identity-list {
+            list-style: none;
+        }
+
+        .identity-list li {
+            padding: 9px 0;
+            border-bottom: 1px solid var(--border);
+            font-size: 13px;
+            color: var(--muted);
+        }
+
+        .identity-list li:last-child {
+            border: none;
+        }
+
+        .identity-list li::before {
+            content: "↗";
+            color: var(--accent);
+            margin-right: 10px;
+        }
+
+        /* Skills */
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+        }
+
+        .skill-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 23px;
+        }
+
+        .skill-card h3 {
+            font-size: 16px;
+            margin-bottom: 12px;
+        }
+
+        .skill-card p {
+            font-size: 13px;
+            color: var(--muted);
+        }
+
+        /* Experience */
+
+        .experience-item {
+            position: relative;
+            padding: 28px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        .experience-item h3 {
+            font-size: 20px;
+            margin-bottom: 5px;
+        }
+
+        .experience-meta {
+            color: var(--accent);
+            font-size: 12px;
+            font-weight: 700;
+            margin-bottom: 17px;
+        }
+
+        .experience-item p {
+            color: var(--muted);
+            font-size: 14px;
+            margin-bottom: 14px;
+        }
+
+        .experience-item ul {
+            padding-left: 20px;
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        .experience-item li {
+            margin-bottom: 8px;
+        }
+
+        /* Projects */
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 17px;
+        }
+
+        .project-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            padding: 25px;
+            border-radius: 8px;
+            transition: .2s ease;
+        }
+
+        .project-card:hover {
+            border-color: rgba(103,183,232,.55);
+            transform: translateY(-3px);
+        }
+
+        .project-number {
+            color: var(--accent);
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 12px;
+            margin-bottom: 17px;
+        }
+
+        .project-card h3 {
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+
+        .project-card p {
+            font-size: 13px;
+            color: var(--muted);
+        }
+
+        /* Workflow */
+
+        .workflow {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+        }
+
+        .workflow-item {
+            padding: 20px;
+            border-left: 2px solid var(--accent);
+            background: var(--surface);
+        }
+
+        .workflow-item h3 {
+            font-size: 15px;
+            margin-bottom: 7px;
+        }
+
+        .workflow-item p {
+            color: var(--muted);
+            font-size: 12px;
+        }
+
+        /* Contact */
+
+        .contact-section {
+            text-align: center;
+            background:
+                radial-gradient(ellipse at center, rgba(57,139,195,.12), transparent 65%);
+        }
+
+        .contact-section .section-description {
+            margin: 0 auto 28px;
+        }
+
+        .contact-details {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 28px;
+        }
+
+        .contact-details a {
+            color: var(--accent);
+            font-size: 13px;
+            overflow-wrap: anywhere;
+        }
+
+        /* Footer */
+
+        footer {
+            padding: 25px 0;
+            color: var(--muted);
+            font-size: 12px;
+        }
+
+        .footer-inner {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        /* Responsive */
+
+        @media (max-width: 760px) {
+            .nav-inner {
+                padding: 15px 0;
+                align-items: flex-start;
+                flex-direction: column;
+            }
+
+            .nav-links {
+                gap: 15px;
+                flex-wrap: wrap;
+                font-size: 11px;
+            }
+
+            .hero {
+                padding: 75px 0 65px;
+            }
+
+            .hero h1 {
+                letter-spacing: -2px;
+            }
+
+            section {
+                padding: 58px 0;
+            }
+
+            .profile-grid,
+            .skills-grid,
+            .projects-grid,
+            .workflow {
+                grid-template-columns: 1fr;
+            }
+
+            .profile-grid {
+                gap: 25px;
+            }
+        }
+
+        @media print {
+            body {
+                background: white;
+                color: #17243a;
+            }
+
+            .navbar, .hero-actions {
+                display: none;
+            }
+
+            section, .hero {
+                background: white;
+                border-color: #ddd;
+            }
+
+            .profile-text, .section-description,
+            .skill-card p, .experience-item p,
+            .experience-item ul, .project-card p,
+            .workflow-item p {
+                color: #444;
+            }
+
+            .skill-card, .experience-item,
+            .project-card, .identity-card,
+            .workflow-item {
+                background: white;
+                border: 1px solid #ddd;
+                break-inside: avoid;
+            }
+
+            .hero h1, .section-title, h3 {
+                color: #14263d;
+            }
+
+            a {
+                color: #17628e;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+
+    <nav class="navbar">
+        <div class="container nav-inner">
+            <a href="#" class="brand">SAN<span>THOSH.</span></a>
+
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Expertise</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+
+    <header class="hero">
+        <div class="container">
+
+            <div class="eyebrow">Professional Portfolio</div>
+
+            <h1>
+                Santhosh<br>
+                <span>Vishwamitra.</span>
+            </h1>
+
+            <div class="hero-subtitle">
+                Web Developer | Digital Publisher | Content & Script Writer
+            </div>
+
+            <p class="hero-description">
+                I build digital platforms, publishing infrastructure,
+                editorial systems and practical automation tools.
+                I am the founder of Vishwamitra Chronicles, an independent
+                publication exploring Geopolitics, Science and Civilizations.
+            </p>
+
+            <div class="hero-actions">
+                <a href="#projects" class="btn btn-primary">Explore My Work</a>
+                <a href="mailto:vishwamitrachronicles@gmail.com" class="btn btn-outline">Get in Touch</a>
+                <a href="https://github.com/svmlabs" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub</a>
+            </div>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- About -->
+
+        <section id="about">
+            <div class="container">
+
+                <div class="section-label">01 / About</div>
+                <h2 class="section-title">Professional Profile</h2>
+
+                <div class="profile-grid">
+
+                    <div class="profile-text">
+
+                        <p>
+                            I am an independent web developer, digital publisher,
+                            content writer and technology enthusiast interested in
+                            building practical digital solutions and sustainable
+                            publishing infrastructure.
+                        </p>
+
+                        <p>
+                            My work combines web development, Python automation,
+                            digital publishing, research management and editorial
+                            systems design.
+                        </p>
+
+                        <p>
+                            In February 2026, I founded
+                            <strong>Vishwamitra Chronicles</strong>, an independent
+                            digital publication covering Geopolitics, Science and
+                            Civilizations.
+                        </p>
+
+                        <p>
+                            I focus on developing lightweight, maintainable systems
+                            that solve practical problems, improve operational
+                            efficiency and support independent digital projects.
+                        </p>
+
+                        <p>
+                            My approach is based on continuous learning,
+                            independent thinking, technical experimentation
+                            and practical implementation.
+                        </p>
+
+                    </div>
+
+                    <div class="identity-card">
+
+                        <h3>Professional Identity</h3>
+
+                        <ul class="identity-list">
+                            <li>Web Development</li>
+                            <li>Digital Publishing</li>
+                            <li>Python Automation</li>
+                            <li>Editorial Systems Development</li>
+                            <li>Content & Blog Writing</li>
+                            <li>Scriptwriting</li>
+                            <li>Research & Information Analysis</li>
+                            <li>Digital Operations</li>
+                        </ul>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills -->
+
+        <section id="skills">
+            <div class="container">
+
+                <div class="section-label">02 / Expertise</div>
+                <h2 class="section-title">Technical & Professional Skills</h2>
+
+                <div class="skills-grid">
+
+                    <article class="skill-card">
+                        <h3>Web Development</h3>
+                        <p>
+                            HTML5, CSS3, responsive web design,
+                            Blogger customisation, website components
+                            and publishing infrastructure.
+                        </p>
+                    </article>
+
+                    <article class="skill-card">
+                        <h3>Python & Automation</h3>
+                        <p>
+                            Python scripting, command-line applications,
+                            operational utilities, workflow automation
+                            and Termux development.
+                        </p>
+                    </article>
+
+                    <article class="skill-card">
+                        <h3>Database Management</h3>
+                        <p>
+                            SQLite, local database organisation,
+                            structured records and application data
+                            management.
+                        </p>
+                    </article>
+
+                    <article class="skill-card">
+                        <h3>Version Control</h3>
+                        <p>
+                            Git, GitHub, repository management,
+                            source control, backups and multi-device
+                            development workflows.
+                        </p>
+                    </article>
+
+                    <article class="skill-card">
+                        <h3>Digital Publishing</h3>
+                        <p>
+                            Blogger, WordPress, RSS infrastructure,
+                            editorial formats, website management
+                            and content distribution.
+                        </p>
+                    </article>
+
+                    <article class="skill-card">
+                        <h3>Writing & Research</h3>
+                        <p>
+                            Article writing, blogging, scriptwriting,
+                            research, source evaluation, evidence
+                            assessment and editorial development.
+                        </p>
+                    </article>
+
+                    <article class="skill-card">
+                        <h3>Editorial Operations</h3>
+                        <p>
+                            Research workflows, topic intelligence,
+                            article verification, quality control
+                            and publication management.
+                        </p>
+                    </article>
+
+                    <article class="skill-card">
+                        <h3>AI-Assisted Workflows</h3>
+                        <p>
+                            Research assistance, information synthesis,
+                            workflow design and AI-supported quality
+                            assessment.
+                        </p>
+                    </article>
+
+                    <article class="skill-card">
+                        <h3>Digital Infrastructure</h3>
+                        <p>
+                            Project organisation, technical documentation,
+                            command-line environments, synchronisation
+                            and operational management.
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience -->
+
+        <section id="experience">
+            <div class="container">
+
+                <div class="section-label">03 / Experience</div>
+                <h2 class="section-title">Professional Experience</h2>
+
+                <article class="experience-item">
+
+                    <h3>Founder & Publisher</h3>
+
+                    <div class="experience-meta">
+                        VISHWAMITRA CHRONICLES | FEBRUARY 2026 – PRESENT
+                    </div>
+
+                    <p>
+                        Founded and independently developed an international-oriented
+                        digital publication focused on Geopolitics, Science and
+                        Civilizations.
+                    </p>
+
+                    <ul>
+                        <li>Established the publication's editorial identity and publishing framework.</li>
+                        <li>Designed multiple specialised editorial formats and production workflows.</li>
+                        <li>Developed custom Blogger infrastructure using HTML and CSS.</li>
+                        <li>Implemented research, evidence assessment and article verification processes.</li>
+                        <li>Created RSS infrastructure and reader feedback mechanisms.</li>
+                        <li>Developed Python-based operational utilities and local database systems.</li>
+                        <li>Managed content production, technical maintenance and digital distribution.</li>
+                    </ul>
+
+                </article>
+
+                <article class="experience-item">
+
+                    <h3>Independent Web Developer & Content Writer</h3>
+
+                    <div class="experience-meta">
+                        INDEPENDENT PROJECTS
+                    </div>
+
+                    <p>
+                        Develops digital interfaces, publishing components,
+                        automation utilities and written content for independent
+                        digital projects.
+                    </p>
+
+                    <ul>
+                        <li>Develops and customises web pages using HTML and CSS.</li>
+                        <li>Creates Python-based utilities for practical operational requirements.</li>
+                        <li>Produces research-based articles, blog content and scripts.</li>
+                        <li>Maintains development projects using Git and GitHub.</li>
+                    </ul>
+
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Projects -->
+
+        <section id="projects">
+            <div class="container">
+
+                <div class="section-label">04 / Selected Work</div>
+                <h2 class="section-title">Projects & Development</h2>
+
+                <div class="projects-grid">
+
+                    <article class="project-card">
+                        <div class="project-number">PROJECT 01</div>
+                        <h3>Vishwamitra Chronicles</h3>
+                        <p>
+                            An independent digital publishing platform covering
+                            Geopolitics, Science and Civilizations, supported by
+                            custom publishing infrastructure, specialised
+                            editorial formats and structured research workflows.
+                           <p> <a href="https://insidestorypress.blogspot.com"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        <u>https://insidestorypress.blogspot.com </u>(Vishwamitra Chronicles)
+                    </a></p>
+                        </p>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-number">PROJECT 02</div>
+                        <h3>VCO – Operations</h3>
+                        <p>
+                            A Python-based operational management application
+                            developed to support scheduling, attendance
+                            management and calendar integration.
+                        </p>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-number">PROJECT 03</div>
+                        <h3>VCN – Operational Tools</h3>
+                        <p>
+                            Python utilities and local database systems
+                            supporting editorial project management,
+                            research organisation and operational workflows.
+                        </p>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-number">PROJECT 04</div>
+                        <h3>Custom Publishing Infrastructure</h3>
+                        <p>
+                            Custom HTML and CSS publishing environment
+                            featuring specialised layouts, responsive
+                            presentation, RSS integration and reader
+                            interaction components.
+                        </p>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-number">PROJECT 05</div>
+                        <h3>Dual-Device Development Workflow</h3>
+                        <p>
+                            Git and GitHub-based development infrastructure
+                            supporting repository management, backups and
+                            project synchronisation across Android devices.
+                        </p>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-number">PROJECT 06</div>
+                        <h3>Editorial Research Architecture</h3>
+                        <p>
+                            Structured systems for topic intelligence,
+                            evidence gathering, research monitoring,
+                            verification and publication distribution.
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Editorial Approach -->
+
+        <section id="approach">
+            <div class="container">
+
+                <div class="section-label">05 / Working Approach</div>
+                <h2 class="section-title">How I Approach My Work</h2>
+
+                <div class="workflow">
+
+                    <div class="workflow-item">
+                        <h3>Research First</h3>
+                        <p>
+                            Understand the problem, investigate the available
+                            information and assess reliable sources.
+                        </p>
+                    </div>
+
+                    <div class="workflow-item">
+                        <h3>Structured Development</h3>
+                        <p>
+                            Design practical systems with clear architecture,
+                            defined workflows and maintainable implementation.
+                        </p>
+                    </div>
+
+                    <div class="workflow-item">
+                        <h3>Continuous Improvement</h3>
+                        <p>
+                            Evaluate results, identify weaknesses and improve
+                            the system through practical implementation.
+                        </p>
+                    </div>
+
+                    <div class="workflow-item">
+                        <h3>Evidence & Accuracy</h3>
+                        <p>
+                            Prioritise credible sources, factual accuracy
+                            and transparent information assessment.
+                        </p>
+                    </div>
+
+                    <div class="workflow-item">
+                        <h3>Human Judgement</h3>
+                        <p>
+                            Use technology and AI as supporting tools
+                            without surrendering independent judgement.
+                        </p>
+                    </div>
+
+                    <div class="workflow-item">
+                        <h3>Resource Efficiency</h3>
+                        <p>
+                            Prefer lightweight, cost-effective and
+                            maintainable solutions over unnecessary complexity.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+
+        <section id="contact" class="contact-section">
+            <div class="container">
+
+                <div class="section-label">06 / Contact</div>
+
+                <h2 class="section-title">
+                    Let's Connect.
+                </h2>
+
+                <p class="section-description">
+                    Interested in web development, digital publishing,
+                    research-driven projects, content production or
+                    technology-enabled solutions? Get in touch.
+                </p>
+
+                <div class="hero-actions" style="justify-content:center;">
+                    <a href="mailto:vishwamitrachronicles@gmail.com"
+                       class="btn btn-primary">
+                        Contact Me
+                    </a>
+
+                    <a href="https://svmlabs.github.io/mydev-portfolio/business-card.html"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="btn btn-outline">
+                        Business Card
+                    </a>
+                </div>
+
+                <div class="contact-details">
+
+                    <a href="mailto:vishwamitrachronicles@gmail.com">
+                        vishwamitrachronicles@gmail.com
+                    </a>
+
+                    <a href="https://github.com/svmlabs"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        GitHub Profile
+                    </a>
+
+                    <a href="https://svmlabs.github.io/mydev-portfolio/business-card.html"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Business Portfolio
+                    </a>
+                    
+<a href="https://insidestorypress.blogspot.com"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Vishwamitra Chronicles
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+
+    <footer>
+        <div class="container footer-inner">
+
+            <div>
+                © <span id="year">2026</span> Santhosh Vishwamitra.
+                All rights reserved.
+            </div>
+
+            <div>
+                Web Development · Digital Publishing · Research
+            </div>
+
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById("year").textContent =
+            new Date().getFullYear();
+    </script>
+
+</body>
+</html>
